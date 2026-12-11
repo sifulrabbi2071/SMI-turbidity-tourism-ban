@@ -3,10 +3,11 @@
 Code and data for the article *Tourism closures did not detectably reduce nearshore turbidity at Saint Martin's Island, Bay of Bengal: a Sentinel-2 counterfactual analysis*.
 
 Md Siful Islam Rabbi, Afshana Parven
+
 Department of Fisheries and Marine Science, Noakhali Science and Technology University, Noakhali 3814, Bangladesh
 
 Archived versions (Zenodo):
-- v2.0 (revised article, Regional Studies in Marine Science): DOI to be added after release
+- v2.0 (revised article, Regional Studies in Marine Science): https://doi.org/10.5281/zenodo.25102065
 - v1.0: https://doi.org/10.5281/zenodo.23237200
 
 ## About the study
@@ -139,7 +140,7 @@ Code and data are released under the Creative Commons Attribution 4.0 Internatio
 
 Please cite the article and this archive:
 
-Rabbi, M.S.I., Parven, A., 2026. Code and data for: Tourism closures did not detectably reduce nearshore turbidity at Saint Martin's Island, Bay of Bengal: a Sentinel-2 counterfactual analysis (v2.0). Zenodo. DOI to be added after release.
+Rabbi, M.S.I., Parven, A., 2026. Code and data for: Tourism closures did not detectably reduce nearshore turbidity at Saint Martin's Island, Bay of Bengal: a Sentinel-2 counterfactual analysis (v2.0). Zenodo. https://doi.org/10.5281/zenodo.25102065
 
 Rahman, R., Azam Chowdhury, K.M., Kibria, M.G., Capuano, T.A., 2026. Assessing the impact of tourism ban on ecosystem recovery in Saint Martin Marine Protected Area, Bangladesh. J. Environ. Manag. Tour. 17(2), 164–180. https://doi.org/10.14505/jemt.v17.2(82).06
 
