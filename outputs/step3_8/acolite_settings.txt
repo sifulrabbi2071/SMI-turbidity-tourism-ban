@@ -1,0 +1,12 @@
+ACOLITE git commit: 91f6a63
+limit=20.51,92.24,20.7,92.41
+s2_target_res=20
+aerosol_correction=dark_spectrum
+dsf_aot_estimate=fixed
+dsf_residual_glint_correction=True
+l2w_parameters=TUR_Dogliotti2015
+ancillary_data=False
+l2w_export_geotiff=False
+rgb_rhot=False
+rgb_rhos=False
+map_l2w=False

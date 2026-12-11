@@ -1,0 +1,13 @@
+spec,zone,R2,RMSE_log
+"Main (Ridge, control + environment)",T_north,0.8771790363769136,0.30786551123012607
+"Main (Ridge, control + environment)",T_east,0.9117377581884837,0.291983693750418
+"Main (Ridge, control + environment)",T_west,0.8837494732596323,0.33946437258366763
+"Main (Ridge, control + environment)",T_south,0.9299124640192689,0.2731351986979068
+C1a No control predictors (environment only),T_north,0.12285089962282547,0.8227378937126426
+C1a No control predictors (environment only),T_east,0.21348703599473462,0.8716137324078188
+C1a No control predictors (environment only),T_west,0.1576135135184772,0.9138026895386702
+C1a No control predictors (environment only),T_south,0.2235173955472225,0.9091240362863975
+C1b Control-only ratio model,T_north,0.7487010229660294,0.440372458462747
+C1b Control-only ratio model,T_east,0.9046210182977834,0.3035270926461916
+C1b Control-only ratio model,T_west,0.7625593853676421,0.48514799423708727
+C1b Control-only ratio model,T_south,0.9137725469563213,0.30295634595955384
